@@ -157,3 +157,27 @@ Stash:   tom
 - Beslut (Pierre 29/12): publicera.
 - Öppet / nästa steg: inget från denna ändring.
 - Git: main, index.html och loggen ändrade, committas och pushas direkt efter denna post.
+- [commit] acb44de main Startsidan: rubrikjustering
+
+## 2026-12-29 11:51 – automatisk ögonblicksbild
+
+```
+Tid:     2026-12-29 11:51
+Branch:  main
+Ändrat:  1 filer ej committade
+   M docs/logg/UTVECKLINGSLOGG.md
+Pushat:  allt (inget före origin/main)
+Senaste 5 commits:
+  acb44de 2026-12-29 11:50 Startsidan: rubrikjustering
+  bc0fff0 2026-12-29 11:47 Startsidan: textjustering
+  7867b2f 2026-12-29 11:22 Ny startsida
+  f72c059 2026-09-30 17:11 Claude Code-hook (SessionEnd + Stop) för automatisk ögonblicksbild, Slack-vidarebefordran via FIXUS_LOG_WEBHOOK och logg-post.sh för sessionsposter
+  381f712 2026-09-30 17:01 Utvecklingslogg för assistenten och ledningsgruppen: loggfil, statusskript, spårade git-hookar och CLAUDE.md-avsnitt
+Stash:   tom
+```
+
+## 2026-12-29 12:05 – session (Claude i VS Code)
+- Gjort: inget ändrat på sidan.
+- Beslut (Pierre 29/12): avsnittet sa-tanker-jag i index.html behålls som det är publicerat.
+- Öppet / nästa steg: inget.
+- Git: main, allt pushat. Bara loggen ändrad, följer med i nästa commit.
