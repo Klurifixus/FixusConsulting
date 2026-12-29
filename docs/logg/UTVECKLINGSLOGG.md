@@ -85,3 +85,51 @@ Stash:   tom
 - Beslut (Pierre 29/12): publicera.
 - Öppet / nästa steg: kontrollera fixusconsulting.se när GitHub Pages har byggt klart.
 - Git: main, 5 ändrade filer, committas som "Ny startsida" och pushas direkt efter denna post.
+- [commit] 7867b2f main Ny startsida
+
+## 2026-12-29 11:24 – automatisk ögonblicksbild
+
+```
+Tid:     2026-12-29 11:24
+Branch:  main
+Ändrat:  1 filer ej committade
+   M docs/logg/UTVECKLINGSLOGG.md
+Pushat:  allt (inget före origin/main)
+Senaste 5 commits:
+  7867b2f 2026-12-29 11:22 Ny startsida
+  f72c059 2026-09-30 17:11 Claude Code-hook (SessionEnd + Stop) för automatisk ögonblicksbild, Slack-vidarebefordran via FIXUS_LOG_WEBHOOK och logg-post.sh för sessionsposter
+  381f712 2026-09-30 17:01 Utvecklingslogg för assistenten och ledningsgruppen: loggfil, statusskript, spårade git-hookar och CLAUDE.md-avsnitt
+  bccfca1 2026-09-09 22:24 Reposition site as profile + catalogue: person-first hero, three customer-language entries
+  e0cff05 2026-06-19 09:10 SEO/AEO: real booking link in HTML, Service schema, title/desc, noindex form
+Stash:   tom
+```
+
+## 2026-12-29 11:24 – session (Claude i VS Code)
+- Gjort: mindre textjustering på startsidan (index.html) i två avsnitt och i strukturerad data.
+- Beslut: inga nya.
+- Öppet / nästa steg: Pierre godkänner texten, sedan commit och push.
+- Git: main, index.html och loggen ändrade, ej committade. Inget opushat.
+
+## 2026-12-29 11:25 – automatisk ögonblicksbild
+
+```
+Tid:     2026-12-29 11:25
+Branch:  main
+Ändrat:  2 filer ej committade
+   M docs/logg/UTVECKLINGSLOGG.md
+   M index.html
+Pushat:  allt (inget före origin/main)
+Senaste 5 commits:
+  7867b2f 2026-12-29 11:22 Ny startsida
+  f72c059 2026-09-30 17:11 Claude Code-hook (SessionEnd + Stop) för automatisk ögonblicksbild, Slack-vidarebefordran via FIXUS_LOG_WEBHOOK och logg-post.sh för sessionsposter
+  381f712 2026-09-30 17:01 Utvecklingslogg för assistenten och ledningsgruppen: loggfil, statusskript, spårade git-hookar och CLAUDE.md-avsnitt
+  bccfca1 2026-09-09 22:24 Reposition site as profile + catalogue: person-first hero, three customer-language entries
+  e0cff05 2026-06-19 09:10 SEO/AEO: real booking link in HTML, Service schema, title/desc, noindex form
+Stash:   tom
+```
+
+## 2026-12-29 10:47 – session (Claude i VS Code)
+- Gjort: bytte ut en punkt i avsnittet sa-tanker-jag i index.html.
+- Beslut: inga nya.
+- Öppet / nästa steg: commit och push från VS Code, sedan kontroll av livesidan.
+- Git: main, index.html och loggen ändrade, ej committade.
