@@ -55,3 +55,33 @@ Stash:   tom
 - Beslut (Pierre): SessionEnd + Stop; Slack ja via FIXUS_LOG_WEBHOOK; merge till main + push trots att loggen blir publikt läsbar på fixusconsulting.se/docs/logg/.
 - Öppet / nästa steg: Pierre lägger webhook-adressen i .env.local (aldrig i git). Claude Code-hooken verifieras i nästa session (hookar läses in vid sessionsstart).
 - Git: branch chore/utvecklingslogg, 8 ändrade filer ej committade (committas nu, mergas till main och pushas direkt efter), 1 commit ej pushad.
+- [commit] f72c059 chore/utvecklingslogg Claude Code-hook (SessionEnd + Stop) för automatisk ögonblicksbild, Slack-vidarebefordran via FIXUS_LOG_WEBHOOK och logg-post.sh för sessionsposter
+
+## 2026-09-30 17:11 – automatisk ögonblicksbild
+
+```
+Tid:     2026-09-30 17:11
+Branch:  main
+Ändrat:  1 filer ej committade
+   M docs/logg/UTVECKLINGSLOGG.md
+Pushat:  allt (inget före origin/main)
+Senaste 5 commits:
+  f72c059 2026-09-30 17:11 Claude Code-hook (SessionEnd + Stop) för automatisk ögonblicksbild, Slack-vidarebefordran via FIXUS_LOG_WEBHOOK och logg-post.sh för sessionsposter
+  381f712 2026-09-30 17:01 Utvecklingslogg för assistenten och ledningsgruppen: loggfil, statusskript, spårade git-hookar och CLAUDE.md-avsnitt
+  bccfca1 2026-09-09 22:24 Reposition site as profile + catalogue: person-first hero, three customer-language entries
+  e0cff05 2026-06-19 09:10 SEO/AEO: real booking link in HTML, Service schema, title/desc, noindex form
+  61b4534 2026-06-18 14:23 Security: self-host fonts + add Content-Security-Policy
+Stash:   tom
+```
+
+## 2026-12-29 10:15 – session (Claude i VS Code)
+- Gjort: startsidan omgjord (ny första skärm, "Vem jag är", "Så tänker jag", belägg, tre situationer, tre frågor). Formulärets val och sitemap uppdaterade.
+- Beslut (Pierre 29/12): nytt innehåll på startsidan godkänt.
+- Öppet / nästa steg: Pierre kör commit och push till main, sedan kontrolleras fixusconsulting.se.
+- Git: main, ocommittat (index.html, fixus.css, uppdragsbeskrivning.html, sitemap.xml, loggen).
+
+## 2026-12-29 11:22 – session (Claude i VS Code)
+- Gjort: startsidan och formuläret testade lokalt i 1440 och 390 px (länkar, meny, formulär, bilder, konsol) utan fel.
+- Beslut (Pierre 29/12): publicera.
+- Öppet / nästa steg: kontrollera fixusconsulting.se när GitHub Pages har byggt klart.
+- Git: main, 5 ändrade filer, committas som "Ny startsida" och pushas direkt efter denna post.
