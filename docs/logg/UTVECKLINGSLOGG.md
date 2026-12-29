@@ -133,3 +133,27 @@ Stash:   tom
 - Beslut: inga nya.
 - Öppet / nästa steg: commit och push från VS Code, sedan kontroll av livesidan.
 - Git: main, index.html och loggen ändrade, ej committade.
+- [commit] bc0fff0 main Startsidan: textjustering
+
+## 2026-12-29 11:48 – automatisk ögonblicksbild
+
+```
+Tid:     2026-12-29 11:48
+Branch:  main
+Ändrat:  1 filer ej committade
+   M docs/logg/UTVECKLINGSLOGG.md
+Pushat:  allt (inget före origin/main)
+Senaste 5 commits:
+  bc0fff0 2026-12-29 11:47 Startsidan: textjustering
+  7867b2f 2026-12-29 11:22 Ny startsida
+  f72c059 2026-09-30 17:11 Claude Code-hook (SessionEnd + Stop) för automatisk ögonblicksbild, Slack-vidarebefordran via FIXUS_LOG_WEBHOOK och logg-post.sh för sessionsposter
+  381f712 2026-09-30 17:01 Utvecklingslogg för assistenten och ledningsgruppen: loggfil, statusskript, spårade git-hookar och CLAUDE.md-avsnitt
+  bccfca1 2026-09-09 22:24 Reposition site as profile + catalogue: person-first hero, three customer-language entries
+Stash:   tom
+```
+
+## 2026-12-29 11:50 – session (Claude i VS Code)
+- Gjort: en rubrik på startsidan (index.html) justerad och kontrollerad lokalt i 1440 och 390 px, utan konsolfel.
+- Beslut (Pierre 29/12): publicera.
+- Öppet / nästa steg: inget från denna ändring.
+- Git: main, index.html och loggen ändrade, committas och pushas direkt efter denna post.
